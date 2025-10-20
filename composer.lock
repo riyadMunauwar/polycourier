@@ -1,0 +1,62 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "5c2a86fba5802dcd1e2eda49b0055b5e",
+    "packages": [
+        {
+            "name": "devriyad/hooks",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/riyadMunauwar/hooks.git",
+                "reference": "52729720b62dc294c2f799e04a6c20bf3fca349a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/riyadMunauwar/hooks/zipball/52729720b62dc294c2f799e04a6c20bf3fca349a",
+                "reference": "52729720b62dc294c2f799e04a6c20bf3fca349a",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "src/Helpers/functions.php"
+                ],
+                "psr-4": {
+                    "Riyad\\Hooks\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Riyad Munauwar",
+                    "email": "riyadmunauwar@gmail.com"
+                }
+            ],
+            "description": "Lightweight, synchronous, WordPress-style hook system for PHP, production-grade, type-safe and extensible.",
+            "support": {
+                "issues": "https://github.com/riyadMunauwar/hooks/issues",
+                "source": "https://github.com/riyadMunauwar/hooks/tree/v0.1.0"
+            },
+            "time": "2025-10-20T08:48:35+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
+}
